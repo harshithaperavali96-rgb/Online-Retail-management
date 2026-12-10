@@ -1,4 +1,3 @@
-# Online-Retail-management-
 # Online Retail Management
 
 A MySQL database project for an online store. It tracks customers,
