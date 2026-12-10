@@ -18,3 +18,6 @@ Use MySQL 8.0.16 or later. Open and run these files in order:
 - Order 1 totals 1,597.00.
 - Laptop Stand and Mechanical Keyboard appear in the low-stock report.
 - USB-C Cable has the highest quantity sold in delivered orders.
+## Query Output
+
+![Order totals from MySQL Workbench](order-totals.png)
